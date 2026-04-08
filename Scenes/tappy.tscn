@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cgtq3nm5s3bgv"]
+
+[ext_resource type="Texture2D" uid="uid://b14v4hp0tq84u" path="res://Assets/plane/planes_sheet.png" id="1_4cnbk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d04dn"]
+atlas = ExtResource("1_4cnbk")
+region = Rect2(0, 0, 88, 73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekwu4"]
+atlas = ExtResource("1_4cnbk")
+region = Rect2(88, 0, 88, 73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17ldb"]
+atlas = ExtResource("1_4cnbk")
+region = Rect2(176, 0, 88, 73)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xqyvc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d04dn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ekwu4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17ldb")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4cnbk"]
+radius = 26.076809
+
+[node name="Tappy" type="CharacterBody2D" unique_id=1624213189]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=304458025]
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_xqyvc")
+animation = &"fly"
+autoplay = "fly"
+frame = 2
+frame_progress = 0.6996663
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1360658679]
+position = Vector2(5, 0)
+shape = SubResource("CircleShape2D_4cnbk")
