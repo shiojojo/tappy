@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cgtq3nm5s3bgv"]
 
 [ext_resource type="Texture2D" uid="uid://b14v4hp0tq84u" path="res://Assets/plane/planes_sheet.png" id="1_4cnbk"]
+[ext_resource type="Script" uid="uid://c0587ysnomqnr" path="res://Scenes/tappy.gd" id="1_d04dn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d04dn"]
 atlas = ExtResource("1_4cnbk")
@@ -35,6 +36,7 @@ animations = [{
 radius = 26.076809
 
 [node name="Tappy" type="CharacterBody2D" unique_id=1624213189]
+script = ExtResource("1_d04dn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=304458025]
 scale = Vector2(0.75, 0.75)
