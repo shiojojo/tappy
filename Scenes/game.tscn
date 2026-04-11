@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://btuds3l04sbx0"]
 
 [ext_resource type="Texture2D" uid="uid://bwhuj5sx7c0kb" path="res://Assets/background/rocks_2.png" id="1_ebmjs"]
+[ext_resource type="Script" uid="uid://bnd3y53vy5eqr" path="res://Scenes/game.gd" id="1_wowpa"]
 [ext_resource type="PackedScene" uid="uid://cgtq3nm5s3bgv" path="res://Scenes/tappy.tscn" id="2_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://cgmkk7glnf6j" path="res://Scenes/barrier.tscn" id="3_wrm1d"]
-[ext_resource type="PackedScene" uid="uid://d0jvylqtlms5y" path="res://Scenes/pipes.tscn" id="4_3dryh"]
 
 [node name="Game" type="Node" unique_id=790915468]
+script = ExtResource("1_wowpa")
 
 [node name="Rocks2" type="Sprite2D" parent="." unique_id=1300711662]
 z_index = -2
@@ -17,5 +18,4 @@ position = Vector2(63, 235)
 
 [node name="Barrier" parent="." unique_id=1166525953 instance=ExtResource("3_wrm1d")]
 
-[node name="Pipes" parent="." unique_id=2112081267 instance=ExtResource("4_3dryh")]
-position = Vector2(311, 303)
+ 

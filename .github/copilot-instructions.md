@@ -23,6 +23,8 @@
 - `instantiate()` を使う（`instance()` は使わない）
 - 変数は `snake_case`、`class_name` は TitleCase
 
+- マルチステップの作業では必ず `manage_todo_list`（TODOリスト）を最初に作成し、進捗を更新してください。
+
 ---
 
 ## 詳細ルール（チェックリストとして使う）
