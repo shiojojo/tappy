@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d0jvylqtlms5y"]
+
+[ext_resource type="PackedScene" uid="uid://c0ig0vodri2jp" path="res://Scenes/pipe.tscn" id="1_7ktcp"]
+[ext_resource type="PackedScene" uid="uid://bqp3x2r53sgfp" path="res://Scenes/laser.tscn" id="2_ws3sl"]
+
+[node name="Pipes" type="Sprite2D" unique_id=2112081267]
+
+[node name="Upper" parent="." unique_id=833231620 instance=ExtResource("1_7ktcp")]
+position = Vector2(-1, -86)
+rotation = 3.1415927
+
+[node name="Lower" parent="." unique_id=943954819 instance=ExtResource("1_7ktcp")]
+position = Vector2(0, 98)
+
+[node name="Laser" parent="." unique_id=1762743180 instance=ExtResource("2_ws3sl")]
+z_index = -1
+position = Vector2(7, 1)
