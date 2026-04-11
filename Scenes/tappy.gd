@@ -5,6 +5,8 @@ const SPEED: float = 100.0
 var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
 const JUMP_FORCE: float = 300.0
 var jump_requested: bool = false
+@onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+ 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -26,3 +28,11 @@ func _physics_process(delta: float) -> void:
 	# 右へ一定速度で移動（衝突は move_and_slide が解決）
 	# velocity.x = SPEED
 	move_and_slide()
+	# 接地したら die() を呼び出して物理処理を止める
+	if is_on_floor():
+		die()
+
+
+func die() -> void:
+	set_physics_process(false)
+	animated_sprite.stop()
