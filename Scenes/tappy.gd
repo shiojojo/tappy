@@ -24,5 +24,5 @@ func _physics_process(delta: float) -> void:
 		velocity.y = - JUMP_FORCE
 		jump_requested = false
 	# 右へ一定速度で移動（衝突は move_and_slide が解決）
-	velocity.x = SPEED
+	# velocity.x = SPEED
 	move_and_slide()
