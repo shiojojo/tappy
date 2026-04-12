@@ -36,6 +36,7 @@ animations = [{
 radius = 26.076809
 
 [node name="Tappy" type="CharacterBody2D" unique_id=1624213189]
+collision_layer = 2
 script = ExtResource("1_d04dn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=304458025]

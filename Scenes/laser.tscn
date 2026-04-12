@@ -44,6 +44,7 @@ _data = {
 }
 
 [node name="Laser" type="Area2D" unique_id=1762743180]
+collision_mask = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2079460122]
 position = Vector2(-8, 2.3841858e-06)

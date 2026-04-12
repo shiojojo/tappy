@@ -18,4 +18,16 @@ position = Vector2(63, 235)
 
 [node name="Barrier" parent="." unique_id=1166525953 instance=ExtResource("3_wrm1d")]
 
- 
+[node name="PipesHolder" type="Node" parent="." unique_id=1142506362]
+
+[node name="UpperSpawn" type="Marker2D" parent="." unique_id=1261632282]
+position = Vector2(530, 280)
+
+[node name="LowerSpawn" type="Marker2D" parent="." unique_id=385188431]
+position = Vector2(530, 550)
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=398696110]
+wait_time = 1.2
+autostart = true
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=509382727]

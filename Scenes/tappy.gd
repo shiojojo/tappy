@@ -34,5 +34,5 @@ func _physics_process(delta: float) -> void:
 
 
 func die() -> void:
-	set_physics_process(false)
+	get_tree().paused = true
 	animated_sprite.stop()
