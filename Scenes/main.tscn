@@ -1,16 +1,11 @@
 [gd_scene format=3 uid="uid://gfb2khdlj3yh"]
 
+[ext_resource type="Script" uid="uid://bibr5m41luxp2" path="res://Scenes/main.gd" id="1_21xkr"]
 [ext_resource type="Texture2D" uid="uid://nat8w66fyqvk" path="res://Assets/background/sky.png" id="1_jjgbg"]
 [ext_resource type="LabelSettings" uid="uid://chj26oh3v1mfa" path="res://Scenes/RedLabel24.tres" id="2_8gbba"]
 [ext_resource type="FontFile" uid="uid://crxlh3c084e8p" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="2_bo1nx"]
+[ext_resource type="LabelSettings" uid="uid://dy286ddfbikbf" path="res://Scenes/blue.tres" id="4_6bp64"]
 [ext_resource type="AudioStream" uid="uid://dckngyykc142w" path="res://Assets/audio/bgm_menu.mp3" id="4_jjvhh"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_jjvhh"]
-font = ExtResource("2_bo1nx")
-font_size = 48
-font_color = Color(0.6781729, 0.8079357, 0.96079546, 1)
-outline_size = 10
-outline_color = Color(0.3855089, 0.3855089, 0.3855089, 1)
 
 [sub_resource type="Animation" id="Animation_flash1"]
 resource_name = "flash"
@@ -46,6 +41,7 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 472.0
 offset_bottom = 854.0
+script = ExtResource("1_21xkr")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=752601503]
 layout_mode = 1
@@ -83,7 +79,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 8
 text = "High Score"
-label_settings = SubResource("LabelSettings_jjvhh")
+label_settings = ExtResource("2_8gbba")
 vertical_alignment = 1
 
 [node name="PressSpaceLabel" type="Label" parent="MC" unique_id=230209344]
@@ -91,7 +87,7 @@ layout_mode = 2
 size_flags_horizontal = 4
 text = "Press Space
 To Play"
-label_settings = ExtResource("2_8gbba")
+label_settings = ExtResource("4_6bp64")
 horizontal_alignment = 1
 vertical_alignment = 1
 

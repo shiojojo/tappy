@@ -4,7 +4,7 @@
 
 [resource]
 font = ExtResource("1_8ewbx")
-font_size = 48
-font_color = Color(0.6781729, 0.8079357, 0.96079546, 1)
+font_size = 24
+font_color = Color(1, 0.16078432, 0.47058824, 1)
 outline_size = 10
 outline_color = Color(0.3855089, 0.3855089, 0.3855089, 1)
