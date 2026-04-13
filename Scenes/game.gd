@@ -26,3 +26,7 @@ func spawn_pipe() -> void:
 	var spawn_y = rng.randf_range(min_y, max_y)
 	pipes.position = Vector2(spawn_x, spawn_y)
 	pipes_holder.add_child(pipes)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		GameManager.goto_main()

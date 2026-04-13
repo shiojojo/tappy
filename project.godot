@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="tappy"
-run/main_scene="uid://btuds3l04sbx0"
+run/main_scene="uid://gfb2khdlj3yh"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*uid://c6muyopm2ve2i"
 
 [display]
 
