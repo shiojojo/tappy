@@ -4,8 +4,9 @@
 [ext_resource type="Script" uid="uid://bnd3y53vy5eqr" path="res://Scenes/game.gd" id="1_wowpa"]
 [ext_resource type="PackedScene" uid="uid://cgtq3nm5s3bgv" path="res://Scenes/tappy.tscn" id="2_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://cgmkk7glnf6j" path="res://Scenes/barrier.tscn" id="3_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://c635ln2g4je5q" path="res://Scenes/game_ui.tscn" id="5_wowpa"]
 
-[node name="Game" type="Node" unique_id=790915468]
+[node name="Game" type="Node" unique_id=365623613]
 script = ExtResource("1_wowpa")
 
 [node name="Rocks2" type="Sprite2D" parent="." unique_id=1300711662]
@@ -31,3 +32,7 @@ wait_time = 1.2
 autostart = true
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=509382727]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=968483469]
+
+[node name="GameUI" parent="CanvasLayer" unique_id=133445386 instance=ExtResource("5_wowpa")]

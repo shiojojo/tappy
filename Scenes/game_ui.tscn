@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://c635ln2g4je5q"]
+
+[ext_resource type="Script" uid="uid://clvnhisq1rcrw" path="res://Scenes/game_ui.gd" id="1_bw2rt"]
+[ext_resource type="FontFile" uid="uid://crxlh3c084e8p" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="1_gek4i"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bw2rt"]
+font = ExtResource("1_gek4i")
+font_size = 32
+font_color = Color(1, 0.16078432, 0.47058824, 1)
+outline_size = 10
+outline_color = Color(0.3855089, 0.3855089, 0.3855089, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gek4i"]
+font = ExtResource("1_gek4i")
+font_size = 48
+font_color = Color(0.821267, 0.45412344, 0.2826561, 1)
+outline_size = 10
+outline_color = Color(0.3855089, 0.3855089, 0.3855089, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xjnnq"]
+font = ExtResource("1_gek4i")
+font_size = 48
+font_color = Color(0.28829405, 0.65590477, 0.37881368, 1)
+outline_size = 10
+outline_color = Color(0.3855089, 0.3855089, 0.3855089, 1)
+
+[node name="GameUI" type="Control" unique_id=133445386]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bw2rt")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1610832080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="ScoreLabel" type="Label" parent="MarginContainer" unique_id=1413232055]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "000"
+label_settings = SubResource("LabelSettings_bw2rt")
+
+[node name="GameOverLabel" type="Label" parent="MarginContainer" unique_id=723140651]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Game Over"
+label_settings = SubResource("LabelSettings_gek4i")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PressSpaceLabel" type="Label" parent="MarginContainer" unique_id=762173349]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Press Space"
+label_settings = SubResource("LabelSettings_xjnnq")
+horizontal_alignment = 1
+vertical_alignment = 1
