@@ -9,6 +9,7 @@ var rng := RandomNumberGenerator.new()
 @onready var lower_spawn: Marker2D = $LowerSpawn
 @onready var spawn_timer: Timer = $SpawnTimer
 @onready var pipes_holder: Node = $PipesHolder
+@onready var tappy: Node = $Tappy
 
 func _ready() -> void:
 	rng.randomize()

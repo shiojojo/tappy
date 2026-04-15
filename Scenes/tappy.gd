@@ -34,5 +34,6 @@ func _physics_process(delta: float) -> void:
 
 
 func die() -> void:
-	get_tree().paused = true
+	SignalHub.announce_player_died()
 	animated_sprite.stop()
+	get_tree().paused = true
