@@ -6,6 +6,7 @@ var gravity: float = ProjectSettings.get_setting("physics/2d/default_gravity")
 const JUMP_FORCE: float = 300.0
 var jump_requested: bool = false
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
  
 
 # Called when the node enters the scene tree for the first time.
@@ -23,8 +24,7 @@ func _physics_process(delta: float) -> void:
 	velocity.y += gravity * delta
 	# ジャンプ要求があれば実行（_input でフラグを立てる）
 	if jump_requested:
-		velocity.y = - JUMP_FORCE
-		jump_requested = false
+		fly()
 	# 右へ一定速度で移動（衝突は move_and_slide が解決）
 	# velocity.x = SPEED
 	move_and_slide()
@@ -32,6 +32,12 @@ func _physics_process(delta: float) -> void:
 	if is_on_floor():
 		die()
 
+
+func fly() -> void:
+	velocity.y = - JUMP_FORCE
+	jump_requested = false
+	if animation_player and animation_player.has_animation("trust"):
+		animation_player.play("trust")
 
 func die() -> void:
 	SignalHub.announce_player_died()
