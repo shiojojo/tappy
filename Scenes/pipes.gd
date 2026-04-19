@@ -22,7 +22,7 @@ func _physics_process(delta: float) -> void:
 
 func _on_screen_exited() -> void:
     print("[pipes] screen_exited at global_position=", global_position)
-    GameManager.add_score(_point)
+    ScoreManager.add_score(_point)
     queue_free()
 
 func _on_screen_entered() -> void:

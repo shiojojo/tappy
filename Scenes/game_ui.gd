@@ -13,9 +13,10 @@ func _ready() -> void:
 
 	# initialize score label and listen for score changes
 	SignalHub.score_changed.connect(_on_score_changed)
-	_on_score_changed(GameManager.score)
+	_on_score_changed(ScoreManager.get_score())
 
 func show_game_over() -> void:
+	ScoreManager.update_high_score_if_needed()
 	game_over_label.show()
 	sound.play()
 
