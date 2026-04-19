@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 GameManager="*uid://c6muyopm2ve2i"
 SignalHub="*uid://bc3tv5s2cw5nf"
+ScoreManager="*uid://dbvefxbjougyq"
 
 [display]
 
