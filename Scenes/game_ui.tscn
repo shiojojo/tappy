@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://clvnhisq1rcrw" path="res://Scenes/game_ui.gd" id="1_bw2rt"]
 [ext_resource type="FontFile" uid="uid://crxlh3c084e8p" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="1_gek4i"]
+[ext_resource type="AudioStream" uid="uid://bvp28n8nn233s" path="res://Assets/audio/game_over.wav" id="3_xjnnq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_bw2rt"]
 font = ExtResource("1_gek4i")
@@ -69,3 +70,6 @@ text = "Press Space"
 label_settings = SubResource("LabelSettings_xjnnq")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1345174240]
+stream = ExtResource("3_xjnnq")

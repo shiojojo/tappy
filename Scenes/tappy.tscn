@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://b14v4hp0tq84u" path="res://Assets/plane/planes_sheet.png" id="1_4cnbk"]
 [ext_resource type="Script" uid="uid://c0587ysnomqnr" path="res://Scenes/tappy.gd" id="1_d04dn"]
+[ext_resource type="AudioStream" uid="uid://bdfpb6tc6n46g" path="res://Assets/audio/engine.mp3" id="3_ekwu4"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d04dn"]
 atlas = ExtResource("1_4cnbk")
@@ -64,7 +65,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(9.9681834e-05, 0.1, 0.3),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [0.0, 0.005235987755983187, 0.0]
+"values": [0.0, -0.4363323129985824, 0.0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_17ldb"]
@@ -91,3 +92,9 @@ shape = SubResource("CircleShape2D_4cnbk")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1911728104]
 libraries/ = SubResource("AnimationLibrary_17ldb")
+
+[node name="Engine" type="AudioStreamPlayer" parent="." unique_id=573894354]
+stream = ExtResource("3_ekwu4")
+volume_db = -6.0
+autoplay = true
+parameters/looping = true
