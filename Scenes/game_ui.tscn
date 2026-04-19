@@ -73,3 +73,10 @@ vertical_alignment = 1
 
 [node name="Sound" type="AudioStreamPlayer" parent="." unique_id=1345174240]
 stream = ExtResource("3_xjnnq")
+[node name="GameOverTimer" type="Timer" parent="." unique_id=1357924680]
+one_shot = true
+wait_time = 2.0
+
+[node name="Timer" type="Timer" parent="." unique_id=2004535678]
+wait_time = 2.0
+one_shot = true

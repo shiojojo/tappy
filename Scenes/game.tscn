@@ -34,5 +34,6 @@ autostart = true
 [node name="Marker2D" type="Marker2D" parent="." unique_id=509382727]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=968483469]
+process_mode = 3
 
 [node name="GameUI" parent="CanvasLayer" unique_id=133445386 instance=ExtResource("5_wowpa")]
