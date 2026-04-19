@@ -7,6 +7,7 @@ extends Sprite2D
 @onready var lower_pipe: Area2D = $Lower
 @onready var laser: Area2D = $Laser
 const TAPPY_LAYER := 2
+@export var _point := 1
 
 func _ready() -> void:
     screen_notifier.screen_entered.connect(_on_screen_entered)
@@ -21,6 +22,7 @@ func _physics_process(delta: float) -> void:
 
 func _on_screen_exited() -> void:
     print("[pipes] screen_exited at global_position=", global_position)
+    GameManager.add_score(_point)
     queue_free()
 
 func _on_screen_entered() -> void:
