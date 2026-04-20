@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c0ig0vodri2jp" path="res://Scenes/pipe.tscn" id="1_7ktcp"]
 [ext_resource type="PackedScene" uid="uid://bqp3x2r53sgfp" path="res://Scenes/laser.tscn" id="2_ws3sl"]
 [ext_resource type="Script" uid="uid://bu5h1qjo4uy8t" path="res://Scenes/pipes.gd" id="3_pipesgd"]
+[ext_resource type="AudioStream" uid="uid://b41gloe0qsatc" path="res://Assets/audio/score.wav" id="4_l3813"]
 
 [node name="Pipes" type="Sprite2D" unique_id=2112081267]
 script = ExtResource("3_pipesgd")
@@ -24,3 +25,6 @@ position = Vector2(7, 1)
 wait_time = 20.0
 one_shot = true
 autostart = true
+
+[node name="ScoreSound" type="AudioStreamPlayer" parent="." unique_id=2091771647]
+stream = ExtResource("4_l3813")

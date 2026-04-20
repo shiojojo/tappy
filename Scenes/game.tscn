@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bwhuj5sx7c0kb" path="res://Assets/background/rocks_2.png" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://bnd3y53vy5eqr" path="res://Scenes/game.gd" id="1_wowpa"]
+[ext_resource type="PackedScene" uid="uid://bspkgw6sbjumm" path="res://Scenes/scrolling_bg.tscn" id="2_i6g32"]
 [ext_resource type="PackedScene" uid="uid://cgtq3nm5s3bgv" path="res://Scenes/tappy.tscn" id="2_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://cgmkk7glnf6j" path="res://Scenes/barrier.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://c635ln2g4je5q" path="res://Scenes/game_ui.tscn" id="5_wowpa"]
@@ -9,7 +10,12 @@
 [node name="Game" type="Node" unique_id=365623613]
 script = ExtResource("1_wowpa")
 
+[node name="ScrollingBg" parent="." unique_id=1185328119 instance=ExtResource("2_i6g32")]
+z_index = -2
+scale = Vector2(0.79, 0.79)
+
 [node name="Rocks2" type="Sprite2D" parent="." unique_id=1300711662]
+visible = false
 z_index = -2
 position = Vector2(840, 311)
 texture = ExtResource("1_ebmjs")

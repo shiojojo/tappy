@@ -6,6 +6,7 @@ extends Sprite2D
 @onready var upper_pipe: Area2D = $Upper
 @onready var lower_pipe: Area2D = $Lower
 @onready var laser: Area2D = $Laser
+@onready var score_sound: AudioStreamPlayer = $ScoreSound
 const TAPPY_LAYER := 2
 @export var _point := 1
 
@@ -22,6 +23,11 @@ func _physics_process(delta: float) -> void:
 
 func _on_screen_exited() -> void:
     print("[pipes] screen_exited at global_position=", global_position)
+    var current_scene := get_tree().current_scene
+    if current_scene:
+        score_sound.reparent(current_scene)
+        score_sound.finished.connect(score_sound.queue_free, CONNECT_ONE_SHOT)
+    score_sound.play()
     ScoreManager.add_score(_point)
     queue_free()
 

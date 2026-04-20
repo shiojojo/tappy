@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bspkgw6sbjumm"]
+
+[ext_resource type="Texture2D" uid="uid://d4a6cbkogeo2g" path="res://Assets/background/clouds_1.png" id="1_5nktf"]
+[ext_resource type="Texture2D" uid="uid://nat8w66fyqvk" path="res://Assets/background/sky.png" id="1_l5ci2"]
+[ext_resource type="Texture2D" uid="uid://bwd3wjr8qpce" path="res://Assets/background/clouds_2.png" id="3_vbi72"]
+[ext_resource type="Texture2D" uid="uid://bnysgrks8jeis" path="res://Assets/background/rocks_1.png" id="4_6j2dj"]
+[ext_resource type="Texture2D" uid="uid://bwhuj5sx7c0kb" path="res://Assets/background/rocks_2.png" id="5_nfbaa"]
+
+[node name="ScrollingBg" type="Node2D" unique_id=1185328119]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1004663271]
+texture = ExtResource("1_l5ci2")
+centered = false
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=853386992]
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(-10, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=2122595010]
+texture = ExtResource("1_5nktf")
+centered = false
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=629182202]
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(-20, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=1374305092]
+texture = ExtResource("3_vbi72")
+centered = false
+
+[node name="Parallax2D3" type="Parallax2D" parent="." unique_id=2007641462]
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(-50, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D3" unique_id=938379760]
+texture = ExtResource("4_6j2dj")
+centered = false
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=446320091]
+repeat_size = Vector2(1920, 0)
+autoscroll = Vector2(-80, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D4" unique_id=385745968]
+texture = ExtResource("5_nfbaa")
+centered = false
